@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-Slop UI/UX"
+  short_description: "AIっぽいUIを見直し、情報の優先順位と操作のしやすさを整える"
+  default_prompt: "$antislop-ui-ux を使って、この画面のAIっぽさを診断し、主要な操作が分かるように改善してください。"
